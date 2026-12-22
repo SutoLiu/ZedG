@@ -28949,7 +28949,7 @@
         "Cancelled": "",
         "Action": "",
         "cancel": "",
-        "X click": ""
+        "X click": "X click"
     },
     "zed/crates/edit_prediction/src/open_ai_compatible.rs": {
         "openai-compatible-api-token": "",
